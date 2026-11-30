@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skin Radiance Clinic — Skin &amp; Aesthetics Clinic, Gaya Bodhgaya Road</title>
+<meta name="description" content="Skin Radiance Clinic, Gaya Bodhgaya Road — pimple treatment ₹1,500/session, dark circles ₹2,000/session, pigmentation & health checkup packages. 4.7★, 15 years in healthcare. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ivory:#F7F1EC;--blush:#E7C6BD;--blush-l:#F6E7E1;--espresso:#332829;--espresso-l:#5A4642;--taupe:#8A736C;--white:#fff;--gold:#B98A5E}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--ivory);color:var(--espresso);line-height:1.65;font-weight:400}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.2}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(247,241,236,.96);backdrop-filter:blur(6px);border-bottom:1px solid #E8DCD2}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1080px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:44px;height:44px;border-radius:50%;background:var(--espresso);color:var(--blush);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700}
+  .brand b{font-family:'Cormorant Garamond',serif;font-size:22px;display:block;line-height:1.05;letter-spacing:.5px}
+  .brand span{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--taupe)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.4px;border:1px solid transparent;cursor:pointer}
+  .btn-dark{background:var(--espresso);color:#fff}
+  .btn-dark:hover{background:#241B19}
+  .btn-wa{background:#25D366;color:#fff}
+  .btn-outline{border-color:var(--espresso);color:var(--espresso);background:transparent}
+  .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center;padding:58px 20px 40px;max-width:1080px;margin:0 auto}
+  .badge-live{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #E8DCD2;color:var(--espresso);font-weight:500;font-size:13.5px;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#2E9E5B;display:inline-block}
+  .dot.closed{background:#C0392B}
+  .hero h1{font-size:clamp(36px,5vw,58px);margin-bottom:14px}
+  .hero h1 em{color:var(--gold);font-style:italic}
+  .hero p.lead{font-size:17.5px;color:var(--espresso-l);margin-bottom:22px}
+  .hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+  .hero-stats{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:var(--taupe)}
+  .hero-stats b{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--espresso);display:block;line-height:1}
+  .hero-img{border-radius:200px 200px 20px 20px;overflow:hidden;box-shadow:0 24px 50px rgba(51,40,41,.2);border:6px solid #fff}
+  .hero-img img{width:100%;height:480px;object-fit:cover;display:block}
+  .cap{font-size:12px;color:var(--taupe);text-align:center;margin-top:8px}
+  .marquee{background:var(--espresso);color:var(--blush);overflow:hidden;padding:13px 0;white-space:nowrap}
+  .marquee span{display:inline-block;padding-left:100%;animation:mq 26s linear infinite;font-family:'Cormorant Garamond',serif;font-size:19px;letter-spacing:2px}
+  @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+  section{padding:54px 20px;max-width:1080px;margin:0 auto}
+  section h2{font-size:clamp(30px,3.8vw,42px);text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:var(--taupe);max-width:620px;margin:0 auto 34px}
+  .treatments{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .tcard{background:#fff;border:1px solid #EDE3D8;border-radius:20px;overflow:hidden}
+  .tcard img{width:100%;height:190px;object-fit:cover;display:block}
+  .tcard .body{padding:22px}
+  .tcard h3{font-size:23px;margin-bottom:6px}
+  .tcard p{font-size:14.5px;color:var(--espresso-l)}
+  .tcard .price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--espresso);margin-top:12px}
+  .tcard .price small{font-family:'Jost',sans-serif;font-size:13px;color:var(--taupe);font-weight:400}
+  .tcard .book{display:inline-block;margin-top:12px;color:var(--gold);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;text-align:center}
+  .why div{background:#fff;border:1px solid #EDE3D8;border-radius:18px;padding:26px 16px}
+  .why .n{font-family:'Cormorant Garamond',serif;font-size:36px;color:var(--gold)}
+  .why p{font-size:14px;color:var(--espresso-l)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+  .panel{background:#fff;border:1px solid #EDE3D8;border-radius:20px;padding:28px}
+  .panel h3{font-size:26px;margin-bottom:14px}
+  table.hours{width:100%;border-collapse:collapse;font-size:15px}
+  table.hours td{padding:9px 4px;border-bottom:1px solid #F3EAE2}
+  table.hours tr.today td{font-weight:600;color:var(--espresso);background:var(--blush-l)}
+  table.hours tr.today td:first-child{border-radius:8px 0 0 8px}
+  table.hours tr.today td:last-child{border-radius:0 8px 8px 0}
+  .today-pill{display:inline-block;background:var(--espresso);color:#fff;font-size:11px;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:middle;font-family:'Jost',sans-serif}
+  .contact-line{font-size:15.5px;margin:8px 0}
+  .contact-line a{color:var(--espresso);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+  form label{display:block;font-size:13.5px;font-weight:500;margin:12px 0 5px;letter-spacing:.3px}
+  form input,form select,form textarea{width:100%;padding:12px 14px;border:1.5px solid #E2D5C8;border-radius:12px;font:inherit;font-size:15px;background:#FFFDFB}
+  form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--gold)}
+  form button{width:100%;margin-top:18px;justify-content:center;font-size:16px}
+  .note{font-size:13px;color:var(--taupe);margin-top:12px;text-align:center}
+  footer{background:var(--espresso);color:#E9D9CE;padding:38px 20px;text-align:center;font-size:14px}
+  footer a{color:#fff}
+  .wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:60}
+  @media(max-width:820px){
+    .hero{grid-template-columns:1fr;padding-top:36px}
+    .hero-img img{height:340px}
+    .split{grid-template-columns:1fr}
+    .nav .btn-outline{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){.marquee span{animation:none;padding-left:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">
+      <span class="mark">S</span>
+      <span><b>Skin Radiance Clinic</b><span>Skin · Hair · Laser · Gaya</span></span>
+    </a>
+    <div>
+      <a class="btn btn-outline" href="tel:+918487077818">📞 Call</a>&nbsp;
+      <a class="btn btn-dark" href="#book">Book Appointment</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div>
+    <span class="badge-live"><span class="dot" id="liveDot"></span><span id="liveText">Checking timings…</span></span>
+    <h1>Reveal your best skin, <em>every day.</em></h1>
+    <p class="lead">Advanced skin treatments in Gaya — pimple care, dark circles, pigmentation and health checkup packages, with 15 years of trusted healthcare behind every session.</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="#book">Book an Appointment</a>
+      <a class="btn btn-wa" href="https://wa.me/918487077818?text=Namaste%2C%20mujhe%20Skin%20Radiance%20Clinic%20mein%20appointment%20book%20karni%20hai.">💬 WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <span><b>4.7 ★</b>813 ratings</span>
+      <span><b>15 yrs</b>in healthcare</span>
+      <span><b>11 AM – 7 PM</b>open all 7 days</span>
+    </div>
+  </div>
+  <div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80" alt="Healthy glowing skin"></div>
+    <p class="cap">Sample photo · Unsplash</p>
+  </div>
+</div>
+
+<div class="marquee"><span>Pimple Treatment &nbsp;✦&nbsp; Dark Circles &nbsp;✦&nbsp; Pigmentation &nbsp;✦&nbsp; Health Checkup Packages &nbsp;✦&nbsp; Skin Consultation &nbsp;✦&nbsp; Pimple Treatment &nbsp;✦&nbsp; Dark Circles &nbsp;✦&nbsp; Pigmentation &nbsp;✦&nbsp; Health Checkup Packages &nbsp;✦&nbsp; Skin Consultation &nbsp;✦&nbsp;</span></div>
+
+<section>
+  <h2>Our Treatments</h2>
+  <p class="sub">Clear prices, honest care. Your skin consultation decides the right plan for you.</p>
+  <div class="treatments">
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=900&q=80" alt="Pimple treatment">
+      <div class="body"><h3>Pimple Treatment</h3><p>Targeted care for acne and pimples — consultation first, then a plan suited to your skin type.</p><div class="price">₹1,500 <small>onwards / session</small></div><a class="book" href="#book">Book this treatment →</a></div>
+    </div>
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=80" alt="Dark circles treatment">
+      <div class="body"><h3>Dark Circles</h3><p>Gentle, effective care for under-eye dark circles — for a fresher, well-rested look.</p><div class="price">₹2,000 <small>onwards / session</small></div><a class="book" href="#book">Book this treatment →</a></div>
+    </div>
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900&q=80" alt="Pigmentation treatment">
+      <div class="body"><h3>Pigmentation Treatment</h3><p>Care for pigmentation and uneven skin tone, planned after a proper skin assessment.</p><div class="price">₹2,507 – ₹2,737 <small>/ session</small></div><a class="book" href="#book">Book this treatment →</a></div>
+    </div>
+    <div class="tcard">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=80" alt="Health checkup packages">
+      <div class="body"><h3>Health Checkup Packages</h3><p>Well-designed health checkup packages for people of all ages — ask on WhatsApp for the package list.</p><div class="price">Price on enquiry</div><a class="book" href="#book">Ask on WhatsApp →</a></div>
+    </div>
+  </div>
+  <p class="cap" style="margin-top:14px">Treatment photos are samples (Unsplash). Prices as listed on Justdial.</p>
+</section>
+
+<section>
+  <h2>Why Gaya trusts Skin Radiance</h2>
+  <p class="sub">A skin clinic with a long record — and hundreds of patient ratings to show for it.</p>
+  <div class="why">
+    <div><div class="n">4.7 ★</div><p>813 patient ratings on Justdial</p></div>
+    <div><div class="n">15 yrs</div><p>In healthcare, serving Gaya families</p></div>
+    <div><div class="n">7 days</div><p>Open every day, 11 AM – 7 PM</p></div>
+    <div><div class="n">✦</div><p>Easy to find — Vaishali Cinema Golambar, behind APSA Medical Shop</p></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="split">
+    <div class="panel">
+      <h3>Clinic Timings</h3>
+      <table class="hours" id="hoursTable">
+        <tr data-day="1"><td>Monday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="2"><td>Tuesday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="3"><td>Wednesday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="4"><td>Thursday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="5"><td>Friday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="6"><td>Saturday</td><td>11:00 AM – 7:00 PM</td></tr>
+        <tr data-day="0"><td>Sunday</td><td>11:00 AM – 7:00 PM</td></tr>
+      </table>
+      <p class="note">Timings as listed on Justdial.</p>
+      <h3 style="margin-top:26px">Visit Us</h3>
+      <p class="contact-line">Vaishali Cinema Golambar, Rajendra Nagar, Behind APSA Medical Shop, Gaya–Bodhgaya Road, Gaya – 823001, Bihar</p>
+      <p class="contact-line">📞 <a href="tel:+918487077818">+91 84870 77818</a></p>
+      <p class="contact-line">💬 <a href="https://wa.me/918487077818">Chat on WhatsApp</a></p>
+    </div>
+    <div class="panel">
+      <h3>Book an Appointment</h3>
+      <p style="font-size:14.5px;color:var(--espresso-l)">Fill this in — it opens WhatsApp with your request ready to send.</p>
+      <form id="bookForm">
+        <label for="fName">Your name</label>
+        <input id="fName" type="text" placeholder="e.g. Anjali Verma" required>
+        <label for="fService">Which treatment?</label>
+        <select id="fService">
+          <option>Pimple Treatment — ₹1,500/session onwards</option>
+          <option>Dark Circles — ₹2,000/session onwards</option>
+          <option>Pigmentation Treatment — ₹2,507–₹2,737/session</option>
+          <option>Health Checkup Package</option>
+          <option>Skin Consultation</option>
+          <option>Something else</option>
+        </select>
+        <label for="fWhen">Preferred day &amp; time</label>
+        <input id="fWhen" type="text" placeholder="e.g. Tomorrow, 12 PM">
+        <label for="fMsg">Anything about your skin concern? (optional)</label>
+        <textarea id="fMsg" rows="3" placeholder="e.g. Pimples from last 2 months."></textarea>
+        <button class="btn btn-wa" type="submit">Send on WhatsApp →</button>
+      </form>
+      <p class="note">Your details go only to the clinic, on WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><b>Skin Radiance Clinic</b> — Skin Clinic, Gaya–Bodhgaya Road, Vaishali Cinema Golambar, Gaya</p>
+  <p style="margin-top:8px">📞 <a href="tel:+918487077818">+91 84870 77818</a> &nbsp;·&nbsp; 💬 <a href="https://wa.me/918487077818">WhatsApp</a> &nbsp;·&nbsp; 🕐 Open 11 AM – 7 PM, all 7 days</p>
+  <p style="margin-top:14px;opacity:.75;font-size:12.5px">Demo website made by Web Wala · Photos are samples unless stated otherwise.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918487077818?text=Namaste%2C%20mujhe%20Skin%20Radiance%20Clinic%20mein%20appointment%20book%20karni%20hai." aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+  // Hours: every day 11:00-19:00 (Justdial listing)
+  var HOURS = {0:[11,19],1:[11,19],2:[11,19],3:[11,19],4:[11,19],5:[11,19],6:[11,19]};
+  var NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(h){var ap=h>=12?'PM':'AM';var hh=h%12;if(hh===0)hh=12;return hh+':00 '+ap;}
+  (function(){
+    var now=new Date(), d=now.getDay(), h=now.getHours()+now.getMinutes()/60;
+    var o=HOURS[d], open=h>=o[0]&&h<o[1];
+    var dot=document.getElementById('liveDot'), txt=document.getElementById('liveText');
+    if(open){dot.classList.remove('closed');txt.textContent='Abhi Khula Hai · '+fmt(o[0])+' – '+fmt(o[1])+' aaj';}
+    else{dot.classList.add('closed');txt.textContent='Abhi Band Hai · Aaj '+fmt(o[0])+' – '+fmt(o[1]);}
+    document.querySelectorAll('#hoursTable tr').forEach(function(tr){
+      if(parseInt(tr.getAttribute('data-day'),10)===d){
+        tr.classList.add('today');
+        tr.children[0].innerHTML=NAMES[d]+' <span class="today-pill">Aaj</span>';
+      }
+    });
+  })();
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('fName').value.trim();
+    var svc=document.getElementById('fService').value;
+    var when=document.getElementById('fWhen').value.trim();
+    var extra=document.getElementById('fMsg').value.trim();
+    var msg='Namaste, main '+name+' hoon. Mujhe Skin Radiance Clinic mein "'+svc+'" ke liye appointment book karni hai.'
+      +(when?(' Preferred day/time: '+when+'.'):'')
+      +(extra?(' Details: '+extra):'')
+      +' Kripya appointment confirm karein. Dhanyavaad!';
+    window.open('https://wa.me/918487077818?text='+encodeURIComponent(msg),'_blank');
+  });
+</script>
+</body>
+</html>
